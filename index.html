@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MT multi_servicio - Tu puente a Mali</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        darkMode: 'class', // Enable class-based dark mode
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            colors: {
+              primary: '#024B7A', // Trust Blue (Confianza)
+              primaryDark: '#003355',
+              secondary: '#3B82F6', // Tech Blue (Tecnología)
+              maliGreen: '#14B53A', // Mali Identity
+              maliYellow: '#FCD116', // Mali Identity
+              maliRed: '#CE1126', // Mali Identity
+              softGray: '#F8FAFC', // Elegant Background
+              textMain: '#1F2937', // Readable Text
+              textLight: '#64748B', // Soft Text
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body { font-family: 'Inter', sans-serif; }
+      /* Global transitions for theme switching */
+      * { transition-property: background-color, border-color, color, fill, stroke; transition-duration: 200ms; }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+</head>
+  <body class="bg-softGray text-textMain antialiased dark:bg-slate-900 dark:text-gray-100">
+    <div id="root"></div>
+  </body>
+</html>
